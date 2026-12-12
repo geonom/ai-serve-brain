@@ -1,0 +1,30 @@
+{
+  "id": "brain",
+  "name": "Second brain",
+  "description": "A second brain for agents: Markdown notes in a Nextcloud folder (or a folder here) that the assistant and other agents read and keep current -- never deleting, never rewriting a page.",
+  "command": [
+    "./run.sh"
+  ],
+  "env": {
+    "PORT": "{port}"
+  },
+  "port": 8106,
+  "bind": "127.0.0.1",
+  "match": [
+    "brain_plugin.app"
+  ],
+  "health_path": "/health",
+  "status_path": "/plugin/status",
+  "category": "tools",
+  "icon": "book",
+  "identity": "single",
+  "maturity": "alpha",
+  "ui": false,
+  "provides": {
+    "tools": {
+      "mcp": "/mcp",
+      "status": "/plugin/status",
+      "gpu": "none"
+    }
+  }
+}
